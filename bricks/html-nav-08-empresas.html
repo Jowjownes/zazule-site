@@ -1,0 +1,26 @@
+<!-- ============================================================
+   MENU 8 — Empresas (dropdown simples)
+   Colar em elemento "Code" dentro do Container da nav bar
+   ============================================================ -->
+<div class="zz-nav-item zz-has-dropdown" data-menu="empresas">
+
+  <button
+    class="zz-nav-link"
+    aria-expanded="false"
+    aria-haspopup="true"
+    aria-controls="dropdown-empresas"
+    data-cta="header_empresas"
+  >
+    Empresas
+    <svg class="zz-chevron" viewBox="0 0 24 24" aria-hidden="true">
+      <polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <ul class="zz-dropdown" id="dropdown-empresas" role="list" aria-label="Empresas">
+    <li><a href="/brindes-corporativos/"     data-cta="header_b2b_brindes">Brindes Corporativos</a></li>
+    <li><a href="/descontos-progressivos-2/" data-cta="header_b2b_descontos">Descontos Progressivos</a></li>
+    <li><a href="/eventos/"                  data-cta="header_b2b_eventos">Eventos</a></li>
+  </ul>
+
+</div>

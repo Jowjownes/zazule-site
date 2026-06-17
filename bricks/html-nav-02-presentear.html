@@ -1,0 +1,47 @@
+<!-- ============================================================
+   MENU 2 — Para Presentear (mega menu com categorias dinâmicas)
+   Parent WooCommerce: 1229
+   Colar em elemento "Code" dentro do Container da nav bar
+   ============================================================ -->
+<div class="zz-nav-item zz-has-mega" data-menu="presentear">
+
+  <button
+    class="zz-nav-link"
+    aria-expanded="false"
+    aria-haspopup="true"
+    aria-controls="mega-presentear"
+    data-cta="header_presentear"
+  >
+    Para Presentear
+    <svg class="zz-chevron" viewBox="0 0 24 24" aria-hidden="true">
+      <polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <div class="zz-mega-menu" id="mega-presentear" role="region" aria-label="Categorias para presentear">
+
+    <!-- Coluna: subcategorias dinâmicas -->
+    <div class="zz-mega-col">
+      <span class="zz-mega-section-title">Presentear por tema</span>
+      <ul class="zz-mega-list" role="list">
+        <?php echo zz_render_subcategory_links(1229, 'header_presentear'); ?>
+      </ul>
+    </div>
+
+    <!-- Coluna: card CTA -->
+    <div class="zz-mega-card-col">
+      <div class="zz-mega-card">
+        <p>Encontre o presente perfeito para cada momento especial</p>
+        <a
+          href="/categoria-produto/para-presentear/"
+          class="zz-mega-card-cta"
+          data-cta="header_mega_presentear_all"
+        >
+          Ver todas as opções →
+        </a>
+      </div>
+    </div>
+
+  </div><!-- /.zz-mega-menu -->
+
+</div>
