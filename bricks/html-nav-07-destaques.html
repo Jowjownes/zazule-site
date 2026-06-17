@@ -1,0 +1,76 @@
+<!-- ============================================================
+   MENU 7 — ✨ Destaques (mega menu 3 colunas dinâmicas)
+   Novidades: parent 325 | Mais Vendidos: parent 340 | Promoções: parent 1233
+   Colar em elemento "Code" dentro do Container da nav bar
+   ============================================================ -->
+<div class="zz-nav-item zz-has-mega" data-menu="destaques">
+
+  <button
+    class="zz-nav-link zz-link-azul"
+    aria-expanded="false"
+    aria-haspopup="true"
+    aria-controls="mega-destaques"
+    data-cta="header_destaques"
+  >
+    ✨ Destaques
+    <svg class="zz-chevron" viewBox="0 0 24 24" aria-hidden="true">
+      <polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <div class="zz-mega-menu zz-mega-destaques" id="mega-destaques" role="region" aria-label="Destaques">
+
+    <!-- Coluna 1: Novidades (parent 325) -->
+    <div class="zz-mega-col">
+      <a
+        href="<?php echo zz_cat_url(325); ?>"
+        class="zz-mega-col-title"
+        data-cta="header_destaques_novidades"
+      >
+        🆕 Novidades
+      </a>
+      <ul class="zz-mega-list" role="list">
+        <?php echo zz_render_subcategory_links(325, 'header_novidades'); ?>
+      </ul>
+      <a href="<?php echo zz_cat_url(325); ?>" class="zz-mega-ver-todas" data-cta="header_destaques_novidades_all">
+        Ver todas →
+      </a>
+    </div>
+
+    <!-- Coluna 2: Mais Vendidos (parent 340) -->
+    <div class="zz-mega-col">
+      <a
+        href="<?php echo zz_cat_url(340); ?>"
+        class="zz-mega-col-title"
+        data-cta="header_destaques_mais_vendidos"
+      >
+        🏆 Mais Vendidos
+      </a>
+      <ul class="zz-mega-list" role="list">
+        <?php echo zz_render_subcategory_links(340, 'header_mais_vendidos'); ?>
+      </ul>
+      <a href="<?php echo zz_cat_url(340); ?>" class="zz-mega-ver-todas" data-cta="header_destaques_mais_vendidos_all">
+        Ver todas →
+      </a>
+    </div>
+
+    <!-- Coluna 3: Promoções (parent 1233) -->
+    <div class="zz-mega-col">
+      <a
+        href="<?php echo zz_cat_url(1233); ?>"
+        class="zz-mega-col-title"
+        data-cta="header_destaques_promocoes"
+      >
+        🔥 Promoções
+      </a>
+      <ul class="zz-mega-list" role="list">
+        <?php echo zz_render_subcategory_links(1233, 'header_promocoes'); ?>
+      </ul>
+      <a href="<?php echo zz_cat_url(1233); ?>" class="zz-mega-ver-todas" data-cta="header_destaques_promocoes_all">
+        Ver todas →
+      </a>
+    </div>
+
+  </div><!-- /.zz-mega-menu -->
+
+</div>
