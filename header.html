@@ -1,0 +1,250 @@
+<!-- ============================================================
+     Zazulê — Header & Menu
+     Colar no Bricks Builder como bloco HTML personalizado
+     ============================================================ -->
+
+<header class="zz-header" role="banner">
+
+  <!-- Barra topo: benefício principal -->
+  <div class="zz-header__topbar" role="note">
+    🚚 Frete grátis acima de R$150 para Sul e Sudeste · Pronto em 30 min nas lojas físicas
+  </div>
+
+  <!-- Corpo: logo + nav + CTA -->
+  <div class="zz-header__body">
+
+    <!-- Logo -->
+    <a href="/" class="zz-header__logo" aria-label="Zazulê — página inicial">
+      <img
+        src="https://zazule.com.br/wp-content/uploads/logo-zazule.png"
+        alt="Zazulê — Azulejos Personalizados"
+        width="140"
+        height="42"
+        loading="eager"
+      />
+    </a>
+
+    <!-- Navegação desktop -->
+    <nav class="zz-header__nav" aria-label="Menu principal">
+      <ul role="list">
+
+        <!-- Personalizar -->
+        <li>
+          <a href="/personalizar-azulejo/" data-cta="header_personalizar">
+            ✏️ Personalizar
+          </a>
+        </li>
+
+        <!-- Para Presentear (dropdown wide) -->
+        <li>
+          <a href="/categoria-produto/para-presentear/" data-cta="header_presentear" aria-haspopup="true">
+            Para Presentear <span class="zz-arrow" aria-hidden="true">▾</span>
+          </a>
+          <ul class="zz-dropdown zz-dropdown--wide" role="list" aria-label="Para Presentear">
+            <li><a href="/categoria-produto/amigos/">Amigos</a></li>
+            <li><a href="/categoria-produto/amor/">Amor</a></li>
+            <li><a href="/categoria-produto/avos/">Avós</a></li>
+            <li><a href="/categoria-produto/boas-energias/">Boas Energias</a></li>
+            <li><a href="/categoria-produto/carnaval/">Carnaval</a></li>
+            <li><a href="/categoria-produto/cinema-e-series/">Cinema & Séries</a></li>
+            <li><a href="/categoria-produto/combinacoes/">Combinações</a></li>
+            <li><a href="/categoria-produto/divertidos/">Divertidos</a></li>
+            <li><a href="/categoria-produto/esportes/">Esportes</a></li>
+            <li><a href="/categoria-produto/familia/">Família</a></li>
+            <li><a href="/categoria-produto/frases/">Frases</a></li>
+            <li><a href="/categoria-produto/inspiradores/">Inspiradores</a></li>
+            <li><a href="/categoria-produto/maes/">Mães</a></li>
+            <li><a href="/categoria-produto/musicas/">Músicas</a></li>
+            <li><a href="/categoria-produto/namorados/">Namorados</a></li>
+            <li><a href="/categoria-produto/natal/">Natal</a></li>
+            <li><a href="/categoria-produto/pais/">Pais</a></li>
+            <li><a href="/categoria-produto/pets/">Pets</a></li>
+            <li><a href="/categoria-produto/plaquinhas/">Plaquinhas</a></li>
+            <li><a href="/categoria-produto/profissoes/">Profissões</a></li>
+            <li><a href="/categoria-produto/religioso/">Religioso</a></li>
+            <li><a href="/categoria-produto/signos/">Signos</a></li>
+            <li><a href="/categoria-produto/viagem/">Viagem</a></li>
+            <li><a href="/categoria-produto/casa/">Casa</a></li>
+            <li><a href="/categoria-produto/cozinha/">Cozinha</a></li>
+          </ul>
+        </li>
+
+        <!-- Para Decorar (dropdown simples) -->
+        <li>
+          <a href="/categoria-produto/para-decorar/" data-cta="header_decorar" aria-haspopup="true">
+            Para Decorar <span class="zz-arrow" aria-hidden="true">▾</span>
+          </a>
+          <ul class="zz-dropdown" role="list" aria-label="Para Decorar">
+            <li><a href="/categoria-produto/casa/">Casa</a></li>
+            <li><a href="/categoria-produto/cozinha/">Cozinha</a></li>
+            <li><a href="/categoria-produto/boas-energias/">Boas Energias</a></li>
+            <li><a href="/categoria-produto/frases/">Frases</a></li>
+            <li><a href="/categoria-produto/inspiradores/">Inspiradores</a></li>
+            <li><a href="/categoria-produto/religioso/">Religioso</a></li>
+          </ul>
+        </li>
+
+        <!-- Kits -->
+        <li>
+          <a href="/categoria-produto/promos-zazu/" data-cta="header_kits" aria-haspopup="true">
+            Kits <span class="zz-arrow" aria-hidden="true">▾</span>
+          </a>
+          <ul class="zz-dropdown" role="list" aria-label="Kits">
+            <li><a href="/categoria-produto/promos-zazu/?kit=duo">Kit Duo (2 azulejos)</a></li>
+            <li><a href="/categoria-produto/promos-zazu/?kit=trio">Kit Trio (3 azulejos)</a></li>
+            <li><a href="/categoria-produto/promos-zazu/?kit=mural">Kit Mural (4 azulejos)</a></li>
+            <li><a href="/descontos-progressivos-2/">Desconto Progressivo</a></li>
+          </ul>
+        </li>
+
+        <!-- Lojas -->
+        <li>
+          <a href="/lojas-zazule/" data-cta="header_lojas">
+            Lojas
+          </a>
+        </li>
+
+        <!-- Brindes Corporativos -->
+        <li>
+          <a href="/brindes-corporativos/" data-cta="header_b2b">
+            Brindes Corporativos
+          </a>
+        </li>
+
+      </ul>
+    </nav>
+
+    <!-- CTA + toggle mobile -->
+    <div style="display:flex;align-items:center;gap:12px;">
+      <a
+        href="/personalizar-azulejo/"
+        class="zz-header__cta"
+        data-cta="header_cta_personalizar"
+        aria-label="Personalizar azulejo agora"
+      >
+        Personalizar Agora
+      </a>
+
+      <button
+        class="zz-header__toggle"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="zz-drawer"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+  </div><!-- /.zz-header__body -->
+
+  <!-- Drawer mobile -->
+  <nav
+    id="zz-drawer"
+    class="zz-header__drawer"
+    aria-label="Menu mobile"
+    aria-hidden="true"
+  >
+    <ul class="zz-drawer__list" role="list">
+
+      <li>
+        <a href="/personalizar-azulejo/" data-cta="mobile_personalizar">✏️ Personalizar</a>
+      </li>
+
+      <li>
+        <button
+          class="zz-drawer__toggle"
+          aria-expanded="false"
+          aria-controls="drawer-presentear"
+          data-cta="mobile_presentear"
+        >
+          Para Presentear <span aria-hidden="true">▾</span>
+        </button>
+        <ul id="drawer-presentear" class="zz-drawer__submenu" role="list">
+          <li><a href="/categoria-produto/amigos/">Amigos</a></li>
+          <li><a href="/categoria-produto/amor/">Amor</a></li>
+          <li><a href="/categoria-produto/avos/">Avós</a></li>
+          <li><a href="/categoria-produto/familia/">Família</a></li>
+          <li><a href="/categoria-produto/maes/">Mães</a></li>
+          <li><a href="/categoria-produto/namorados/">Namorados</a></li>
+          <li><a href="/categoria-produto/natal/">Natal</a></li>
+          <li><a href="/categoria-produto/pais/">Pais</a></li>
+          <li><a href="/categoria-produto/pets/">Pets</a></li>
+          <li><a href="/categoria-produto/signos/">Signos</a></li>
+          <li><a href="/categoria-produto/profissoes/">Profissões</a></li>
+          <li><a href="/categoria-produto/frases/">Frases</a></li>
+          <li><a href="/categoria-produto/inspiradores/">Inspiradores</a></li>
+          <li><a href="/categoria-produto/religioso/">Religioso</a></li>
+          <li><a href="/categoria-produto/divertidos/">Divertidos</a></li>
+          <li><a href="/categoria-produto/esportes/">Esportes</a></li>
+          <li><a href="/categoria-produto/musicas/">Músicas</a></li>
+          <li><a href="/categoria-produto/viagem/">Viagem</a></li>
+          <li><a href="/categoria-produto/cinema-e-series/">Cinema & Séries</a></li>
+          <li><a href="/categoria-produto/combinacoes/">Combinações</a></li>
+          <li><a href="/categoria-produto/plaquinhas/">Plaquinhas</a></li>
+          <li><a href="/categoria-produto/boas-energias/">Boas Energias</a></li>
+          <li><a href="/categoria-produto/carnaval/">Carnaval</a></li>
+          <li><a href="/categoria-produto/casa/">Casa</a></li>
+          <li><a href="/categoria-produto/cozinha/">Cozinha</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <button
+          class="zz-drawer__toggle"
+          aria-expanded="false"
+          aria-controls="drawer-decorar"
+          data-cta="mobile_decorar"
+        >
+          Para Decorar <span aria-hidden="true">▾</span>
+        </button>
+        <ul id="drawer-decorar" class="zz-drawer__submenu" role="list">
+          <li><a href="/categoria-produto/casa/">Casa</a></li>
+          <li><a href="/categoria-produto/cozinha/">Cozinha</a></li>
+          <li><a href="/categoria-produto/boas-energias/">Boas Energias</a></li>
+          <li><a href="/categoria-produto/frases/">Frases</a></li>
+          <li><a href="/categoria-produto/inspiradores/">Inspiradores</a></li>
+          <li><a href="/categoria-produto/religioso/">Religioso</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <button
+          class="zz-drawer__toggle"
+          aria-expanded="false"
+          aria-controls="drawer-kits"
+          data-cta="mobile_kits"
+        >
+          Kits <span aria-hidden="true">▾</span>
+        </button>
+        <ul id="drawer-kits" class="zz-drawer__submenu" role="list">
+          <li><a href="/categoria-produto/promos-zazu/?kit=duo">Kit Duo (2 azulejos)</a></li>
+          <li><a href="/categoria-produto/promos-zazu/?kit=trio">Kit Trio (3 azulejos)</a></li>
+          <li><a href="/categoria-produto/promos-zazu/?kit=mural">Kit Mural (4 azulejos)</a></li>
+          <li><a href="/descontos-progressivos-2/">Desconto Progressivo</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <a href="/lojas-zazule/" data-cta="mobile_lojas">Lojas</a>
+      </li>
+
+      <li>
+        <a href="/brindes-corporativos/" data-cta="mobile_b2b">Brindes Corporativos</a>
+      </li>
+
+    </ul>
+
+    <div class="zz-drawer__cta-wrap">
+      <a
+        href="/personalizar-azulejo/"
+        class="zz-header__cta"
+        data-cta="mobile_cta_personalizar"
+      >
+        ✏️ Personalizar Agora
+      </a>
+    </div>
+  </nav>
+
+</header>

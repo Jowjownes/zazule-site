@@ -1,0 +1,298 @@
+/* ============================================================
+   Zazulê — Header & Menu
+   Escopo: .zz-header  |  Mobile-first
+   ============================================================ */
+
+/* --- Reset & variáveis ------------------------------------ */
+.zz-header *,
+.zz-header *::before,
+.zz-header *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.zz-header {
+  --azul:    #1FBDC6;
+  --verde:   #B2BA35;
+  --preto:   #000000;
+  --branco:  #FFFFFF;
+  --cinza-bg: #F8F8F8;
+  --shadow:  0 2px 12px rgba(0,0,0,.10);
+  --radius:  8px;
+  --transition: .22s ease;
+
+  font-family: 'Inter', Arial, sans-serif;
+  background: var(--branco);
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 9000;
+  width: 100%;
+}
+
+/* --- Barra superior (frete grátis) ----------------------- */
+.zz-header__topbar {
+  background: var(--azul);
+  color: var(--branco);
+  text-align: center;
+  font-size: .78rem;
+  font-weight: 600;
+  letter-spacing: .02em;
+  padding: 6px 16px;
+}
+
+/* --- Corpo principal ------------------------------------- */
+.zz-header__body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  max-width: 1280px;
+  margin: 0 auto;
+  gap: 16px;
+}
+
+/* --- Logo ----------------------------------------------- */
+.zz-header__logo img {
+  height: 42px;
+  width: auto;
+  display: block;
+}
+
+/* --- Nav (desktop) --------------------------------------- */
+.zz-header__nav {
+  display: none;
+}
+
+.zz-header__nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.zz-header__nav > ul > li {
+  position: relative;
+}
+
+.zz-header__nav > ul > li > a {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 12px;
+  font-size: .9rem;
+  font-weight: 600;
+  color: var(--preto);
+  text-decoration: none;
+  border-radius: var(--radius);
+  transition: background var(--transition), color var(--transition);
+  white-space: nowrap;
+}
+
+.zz-header__nav > ul > li > a:hover,
+.zz-header__nav > ul > li > a:focus-visible {
+  background: var(--cinza-bg);
+  color: var(--azul);
+}
+
+/* seta dropdown */
+.zz-header__nav > ul > li > a .zz-arrow {
+  font-size: .65rem;
+  transition: transform var(--transition);
+  line-height: 1;
+}
+
+.zz-header__nav > ul > li:hover > a .zz-arrow,
+.zz-header__nav > ul > li:focus-within > a .zz-arrow {
+  transform: rotate(180deg);
+}
+
+/* --- Dropdown ------------------------------------------- */
+.zz-dropdown {
+  display: none;
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--branco);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(0,0,0,.07);
+  min-width: 220px;
+  padding: 8px 0;
+  z-index: 100;
+}
+
+.zz-header__nav > ul > li:hover .zz-dropdown,
+.zz-header__nav > ul > li:focus-within .zz-dropdown {
+  display: block;
+}
+
+/* dropdown wide (Para Presentear tem muitos itens) */
+.zz-dropdown--wide {
+  min-width: 680px;
+  left: 0;
+  transform: none;
+  display: none;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0;
+  padding: 16px;
+}
+
+.zz-header__nav > ul > li:hover .zz-dropdown--wide,
+.zz-header__nav > ul > li:focus-within .zz-dropdown--wide {
+  display: grid;
+}
+
+.zz-dropdown a {
+  display: block;
+  padding: 8px 16px;
+  font-size: .85rem;
+  color: var(--preto);
+  text-decoration: none;
+  transition: background var(--transition), color var(--transition);
+  border-radius: 4px;
+}
+
+.zz-dropdown a:hover {
+  background: var(--cinza-bg);
+  color: var(--azul);
+}
+
+/* --- CTA botão ------------------------------------------ */
+.zz-header__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--verde);
+  color: var(--preto);
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: .88rem;
+  font-weight: 700;
+  padding: 10px 18px;
+  border-radius: var(--radius);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: filter var(--transition), transform var(--transition);
+}
+
+.zz-header__cta:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+/* --- Hamburger (mobile) ---------------------------------- */
+.zz-header__toggle {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 36px;
+  height: 36px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: var(--radius);
+  transition: background var(--transition);
+}
+
+.zz-header__toggle:hover { background: var(--cinza-bg); }
+
+.zz-header__toggle span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--preto);
+  border-radius: 2px;
+  transition: transform .25s, opacity .2s;
+}
+
+/* estado aberto */
+.zz-header__toggle[aria-expanded="true"] span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+.zz-header__toggle[aria-expanded="true"] span:nth-child(2) {
+  opacity: 0;
+}
+.zz-header__toggle[aria-expanded="true"] span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* --- Drawer mobile -------------------------------------- */
+.zz-header__drawer {
+  display: none;
+  background: var(--branco);
+  border-top: 1px solid rgba(0,0,0,.07);
+  padding: 12px 0 24px;
+  overflow-y: auto;
+  max-height: calc(100vh - 80px);
+}
+
+.zz-header__drawer.is-open {
+  display: block;
+}
+
+.zz-drawer__list {
+  list-style: none;
+}
+
+.zz-drawer__list li {
+  border-bottom: 1px solid rgba(0,0,0,.05);
+}
+
+.zz-drawer__list > li > a,
+.zz-drawer__list > li > button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 14px 20px;
+  font-size: .95rem;
+  font-weight: 600;
+  color: var(--preto);
+  text-decoration: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: 'Inter', Arial, sans-serif;
+}
+
+.zz-drawer__submenu {
+  display: none;
+  background: var(--cinza-bg);
+  list-style: none;
+  padding: 4px 0;
+}
+
+.zz-drawer__submenu.is-open { display: block; }
+
+.zz-drawer__submenu li a {
+  display: block;
+  padding: 10px 32px;
+  font-size: .88rem;
+  color: #333;
+  text-decoration: none;
+}
+
+.zz-drawer__submenu li a:hover { color: var(--azul); }
+
+.zz-drawer__cta-wrap {
+  padding: 16px 20px 0;
+}
+
+.zz-drawer__cta-wrap .zz-header__cta {
+  width: 100%;
+  justify-content: center;
+  font-size: .95rem;
+  padding: 13px;
+}
+
+/* --- Desktop breakpoint ---------------------------------- */
+@media (min-width: 1024px) {
+  .zz-header__toggle { display: none; }
+  .zz-header__nav    { display: block; }
+  .zz-header__drawer { display: none !important; }
+  .zz-header__body   { padding: 14px 40px; }
+}
